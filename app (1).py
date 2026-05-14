@@ -7,9 +7,9 @@ from prophet import Prophet
 st.title("Disease Forecast Dashboard")
 
 # Load dataset
-df = pd.read_csv("dataset for workshop.csv")
+df = pd.read_csv("dataset for workshop.csv.xls")
 
-st.sidebar.header("Forecast Settings")
+st.sidebar.header("Iyin Forecast Settings")
 
 forecast_unit = st.sidebar.selectbox(
     "Forecast by:",
